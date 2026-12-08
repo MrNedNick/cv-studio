@@ -83,7 +83,10 @@ test.describe('without JavaScript', () => {
   }) => {
     await page.goto('./')
     await expect(
-      page.getByRole('heading', { name: 'Your experience. At its best. ✳' }),
+      page.getByRole('heading', {
+        name: 'Your experience. At its best.',
+        exact: true,
+      }),
     ).toBeVisible()
     await expect(
       page.getByText(/Enable JavaScript to use the editor/),

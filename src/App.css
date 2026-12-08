@@ -2405,8 +2405,8 @@ dialog p {
     padding: 25px 12px 0;
   }
   .hero-trust {
-    font-size: 7.5px;
-    gap: 9px;
+    font-size: 11px;
+    gap: 6px 10px;
   }
   .document-title strong {
     max-width: 110px;

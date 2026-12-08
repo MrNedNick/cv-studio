@@ -693,7 +693,9 @@ export default function App({
             {t('В лучшем', 'At its')}
             <br />
             <em>{t('виде.', 'best.')}</em>
-            <span className="heading-spark">✳</span>
+            <span className="heading-spark" aria-hidden="true">
+              ✳
+            </span>
           </h1>
           <p className="hero-description">
             {t(
